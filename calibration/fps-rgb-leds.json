@@ -1,0 +1,1124 @@
+{
+  "device" : "HyperX Alloy FPS RGB (0951:16DC)",
+  "entries" : [
+    {
+      "key" : "Esc",
+      "offset" : 8,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 41
+    },
+    {
+      "key" : "` (Grave)",
+      "offset" : 9,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 53
+    },
+    {
+      "key" : "Tab",
+      "offset" : 10,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 43
+    },
+    {
+      "key" : "Caps Lock",
+      "offset" : 11,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 57
+    },
+    {
+      "key" : "Shift izq",
+      "offset" : 12,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 225
+    },
+    {
+      "key" : "Ctrl izq",
+      "offset" : 13,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 224
+    },
+    {
+      "key" : "F12",
+      "offset" : 14,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 69
+    },
+    {
+      "key" : "= (Equal)",
+      "offset" : 15,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 46
+    },
+    {
+      "key" : "F9",
+      "offset" : 16,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 66
+    },
+    {
+      "key" : "9",
+      "offset" : 17,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 38
+    },
+    {
+      "key" : "O",
+      "offset" : 18,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 18
+    },
+    {
+      "key" : "L",
+      "offset" : 19,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 15
+    },
+    {
+      "key" : ", (Comma)",
+      "offset" : 20,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 54
+    },
+    {
+      "key" : "Menu (Application)",
+      "offset" : 21,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 101
+    },
+    {
+      "key" : "# (NonUS Hash)",
+      "offset" : 22,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 50
+    },
+    {
+      "key" : "←",
+      "offset" : 23,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 80
+    },
+    {
+      "key" : "F1",
+      "offset" : 24,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 58
+    },
+    {
+      "key" : "1",
+      "offset" : 25,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 30
+    },
+    {
+      "key" : "Q",
+      "offset" : 26,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 20
+    },
+    {
+      "key" : "A",
+      "offset" : 27,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 4
+    },
+    {
+      "key" : "< > (NonUS Backslash)",
+      "offset" : 28,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 100
+    },
+    {
+      "key" : "Win izq",
+      "offset" : 29,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 227
+    },
+    {
+      "key" : "Print Screen",
+      "offset" : 30,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 70
+    },
+    {
+      "offset" : 31,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F10",
+      "offset" : 32,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 67
+    },
+    {
+      "key" : "0",
+      "offset" : 33,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 39
+    },
+    {
+      "key" : "P",
+      "offset" : 34,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 19
+    },
+    {
+      "key" : "; (Semicolon)",
+      "offset" : 35,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 51
+    },
+    {
+      "key" : ". (Period)",
+      "offset" : 36,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 55
+    },
+    {
+      "offset" : 37,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Enter",
+      "offset" : 38,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 40
+    },
+    {
+      "key" : "↓",
+      "offset" : 39,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 81
+    },
+    {
+      "key" : "F2",
+      "offset" : 40,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 59
+    },
+    {
+      "key" : "2",
+      "offset" : 41,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 31
+    },
+    {
+      "key" : "W",
+      "offset" : 42,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 26
+    },
+    {
+      "key" : "S",
+      "offset" : 43,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 22
+    },
+    {
+      "key" : "Z",
+      "offset" : 44,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 29
+    },
+    {
+      "key" : "Alt izq",
+      "offset" : 45,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 226
+    },
+    {
+      "key" : "Scroll Lock",
+      "offset" : 46,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 71
+    },
+    {
+      "key" : "Backspace",
+      "offset" : 47,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 42
+    },
+    {
+      "key" : "F11",
+      "offset" : 48,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 68
+    },
+    {
+      "key" : "- (Minus)",
+      "offset" : 49,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 45
+    },
+    {
+      "key" : "[ (LeftBracket)",
+      "offset" : 50,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 47
+    },
+    {
+      "key" : "' (Quote)",
+      "offset" : 51,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 52
+    },
+    {
+      "key" : "\/ (Slash)",
+      "offset" : 52,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 56
+    },
+    {
+      "offset" : 53,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 54,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "→",
+      "offset" : 55,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 79
+    },
+    {
+      "key" : "F3",
+      "offset" : 56,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 60
+    },
+    {
+      "key" : "3",
+      "offset" : 57,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 32
+    },
+    {
+      "key" : "E",
+      "offset" : 58,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 8
+    },
+    {
+      "key" : "D",
+      "offset" : 59,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 7
+    },
+    {
+      "key" : "X",
+      "offset" : 60,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 27
+    },
+    {
+      "offset" : 61,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Pause",
+      "offset" : 62,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 72
+    },
+    {
+      "key" : "Delete",
+      "offset" : 63,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 76
+    },
+    {
+      "offset" : 64,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num 7",
+      "offset" : 65,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 95
+    },
+    {
+      "offset" : 66,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 67,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num Lock",
+      "offset" : 68,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 83
+    },
+    {
+      "key" : "Num 6",
+      "offset" : 69,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 94
+    },
+    {
+      "offset" : 70,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 71,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F4",
+      "offset" : 72,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 61
+    },
+    {
+      "key" : "4",
+      "offset" : 73,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 33
+    },
+    {
+      "key" : "R",
+      "offset" : 74,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 21
+    },
+    {
+      "key" : "F",
+      "offset" : 75,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 9
+    },
+    {
+      "key" : "C",
+      "offset" : 76,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 6
+    },
+    {
+      "key" : "Espacio",
+      "offset" : 77,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 44
+    },
+    {
+      "key" : "Insert",
+      "offset" : 78,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 73
+    },
+    {
+      "key" : "End",
+      "offset" : 79,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 77
+    },
+    {
+      "offset" : 80,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num 8",
+      "offset" : 81,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 96
+    },
+    {
+      "offset" : 82,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 83,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num \/",
+      "offset" : 84,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 84
+    },
+    {
+      "key" : "Num 1",
+      "offset" : 85,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 89
+    },
+    {
+      "offset" : 86,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 87,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F5",
+      "offset" : 88,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 62
+    },
+    {
+      "key" : "5",
+      "offset" : 89,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 34
+    },
+    {
+      "key" : "T",
+      "offset" : 90,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 23
+    },
+    {
+      "key" : "G",
+      "offset" : 91,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 10
+    },
+    {
+      "key" : "V",
+      "offset" : 92,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 25
+    },
+    {
+      "offset" : 93,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Home",
+      "offset" : 94,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 74
+    },
+    {
+      "key" : "Page Down",
+      "offset" : 95,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 78
+    },
+    {
+      "offset" : 96,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num 9",
+      "offset" : 97,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 97
+    },
+    {
+      "offset" : 98,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 99,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num *",
+      "offset" : 100,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 85
+    },
+    {
+      "key" : "Num 2",
+      "offset" : 101,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 90
+    },
+    {
+      "offset" : 102,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 103,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F6",
+      "offset" : 104,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 63
+    },
+    {
+      "key" : "6",
+      "offset" : 105,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 35
+    },
+    {
+      "key" : "Y",
+      "offset" : 106,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 28
+    },
+    {
+      "key" : "H",
+      "offset" : 107,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 11
+    },
+    {
+      "key" : "B",
+      "offset" : 108,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 5
+    },
+    {
+      "offset" : 109,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Page Up",
+      "offset" : 110,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 75
+    },
+    {
+      "key" : "Shift der",
+      "offset" : 111,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 229
+    },
+    {
+      "offset" : 112,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 113,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 114,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 115,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num -",
+      "offset" : 116,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 86
+    },
+    {
+      "key" : "Num 3",
+      "offset" : 117,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 91
+    },
+    {
+      "offset" : 118,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 119,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F7",
+      "offset" : 120,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 64
+    },
+    {
+      "key" : "7",
+      "offset" : 121,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 36
+    },
+    {
+      "key" : "U",
+      "offset" : 122,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 24
+    },
+    {
+      "key" : "J",
+      "offset" : 123,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 13
+    },
+    {
+      "key" : "N",
+      "offset" : 124,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 17
+    },
+    {
+      "key" : "Alt der \/ AltGr",
+      "offset" : 125,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 230
+    },
+    {
+      "key" : "] (RightBracket)",
+      "offset" : 126,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 48
+    },
+    {
+      "key" : "Ctrl der",
+      "offset" : 127,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 228
+    },
+    {
+      "offset" : 128,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num 4",
+      "offset" : 129,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 92
+    },
+    {
+      "offset" : 130,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 131,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num +",
+      "offset" : 132,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 87
+    },
+    {
+      "key" : "Num 0",
+      "offset" : 133,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 98
+    },
+    {
+      "offset" : 134,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 135,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "F8",
+      "offset" : 136,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 65
+    },
+    {
+      "key" : "8",
+      "offset" : 137,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 37
+    },
+    {
+      "key" : "I",
+      "offset" : 138,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 12
+    },
+    {
+      "key" : "K",
+      "offset" : 139,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 14
+    },
+    {
+      "key" : "M",
+      "offset" : 140,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 16
+    },
+    {
+      "offset" : 141,
+      "packet" : "main",
+      "result" : "nohid"
+    },
+    {
+      "offset" : 142,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "↑",
+      "offset" : 143,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 82
+    },
+    {
+      "offset" : 144,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num 5",
+      "offset" : 145,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 93
+    },
+    {
+      "offset" : 146,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 147,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "key" : "Num Enter",
+      "offset" : 148,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 88
+    },
+    {
+      "key" : "Num .",
+      "offset" : 149,
+      "packet" : "main",
+      "result" : "key",
+      "usage" : 99
+    },
+    {
+      "offset" : 150,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 151,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 152,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 153,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 154,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 155,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 156,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 157,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 158,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 159,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 160,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 161,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 162,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 163,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 164,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 165,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 166,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 167,
+      "packet" : "main",
+      "result" : "none"
+    },
+    {
+      "offset" : 8,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 9,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 10,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 11,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 12,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 13,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 14,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 15,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 18,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 19,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 72,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 79,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 136,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 137,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 138,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 139,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 140,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 141,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 142,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 143,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 146,
+      "packet" : "ext",
+      "result" : "none"
+    },
+    {
+      "offset" : 147,
+      "packet" : "ext",
+      "result" : "none"
+    }
+  ],
+  "method" : "Modo directo, una posición por vez; tecla identificada por su código HID"
+}
