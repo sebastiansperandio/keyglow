@@ -14,6 +14,7 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BIN_DIR/Keyglow" "$APP/Contents/MacOS/Keyglow"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
+cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 # Firma: un certificado estable hace que macOS recuerde el permiso de
 # Monitorización de entrada entre compilaciones. Con firma ad hoc se pierde cada vez.
 IDENTITY="${KEYGLOW_SIGN_IDENTITY:-$(security find-identity -v -p codesigning 2>/dev/null \

@@ -22,6 +22,10 @@
     <string>14.0</string>
     <key>LSApplicationCategoryType</key>
     <string>public.app-category.utilities</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2026 Sebastian Sperandio. Licencia MIT.</string>
     <key>NSHighResolutionCapable</key>
     <true/>
 </dict>

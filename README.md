@@ -1,3 +1,5 @@
+<img src="docs/images/icon.png" width="96" alt="Ícono de Keyglow">
+
 # Keyglow
 
 App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FPS RGB**. Pintas tecla por tecla, eliges el brillo y lo guardas **en la memoria del teclado**: los colores quedan aunque cierres la app o conectes el teclado en otra computadora. No hace falta nada corriendo en segundo plano.
@@ -28,7 +30,17 @@ App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FP
 
 ## Instalación
 
-Por ahora se compila desde el código. Hace falta Xcode 16 o posterior (Swift 6).
+### Descargar
+
+1. Descarga `Keyglow-x.y.z.zip` de la [última versión](https://github.com/sebastiansperandio/keyglow/releases/latest).
+2. Descomprímelo y mueve **Keyglow** a la carpeta Aplicaciones.
+3. Ábrelo.
+
+La app está firmada y notarizada por Apple. Funciona en Mac con Apple Silicon y con Intel.
+
+### Compilar desde el código
+
+Hace falta Xcode 16 o posterior (Swift 6).
 
 ```sh
 git clone https://github.com/sebastiansperandio/keyglow.git
@@ -63,6 +75,7 @@ Para la vista previa usa el "modo directo" del teclado, que muestra colores sin 
 | `Tests/AlloyFPSKitTests` | Tests del protocolo (`swift test`). |
 | `tools/calibrate.swift` | Calibración: enciende un LED por vez y registra qué tecla es. |
 | `tools/probe.py` | Herramienta de exploración del protocolo (Python + hidapi). |
+| `scripts/` | Compilar la app (`build-app.sh`), publicar una versión firmada y notarizada (`release.sh`) y generar el ícono (`make-icon.swift`). |
 | `calibration/` | Resultado de la calibración (posición de cada LED → tecla). |
 | `docs/PROTOCOL.md` | Protocolo documentado. |
 
