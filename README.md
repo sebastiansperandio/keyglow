@@ -32,15 +32,15 @@ App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FP
 
 ### Descargar
 
-1. Descarga `Keyglow-x.y.z.zip` de la [última versión](https://github.com/sebastiansperandio/keyglow/releases/latest).
-2. Descomprímelo y mueve **Keyglow** a la carpeta Aplicaciones.
+1. En la [última versión](https://github.com/sebastiansperandio/keyglow/releases/latest), dentro de *Assets*, descarga **`Keyglow-x.y.z.zip`**. No descargues *Source code*: es el código fuente, no la app.
+2. Descomprímelo y mueve **Keyglow.app** a la carpeta Aplicaciones.
 3. Ábrelo.
 
 La app está firmada y notarizada por Apple. Funciona en Mac con Apple Silicon y con Intel.
 
 ### Compilar desde el código
 
-Hace falta Xcode 16 o posterior (Swift 6).
+Hace falta Xcode 16 o posterior (Swift 6). La compilación local se llama **Keyglow Dev** y usa otro identificador, para no mezclarse con la versión instalada.
 
 ```sh
 git clone https://github.com/sebastiansperandio/keyglow.git

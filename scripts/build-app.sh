@@ -15,6 +15,15 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BIN_DIR/Keyglow" "$APP/Contents/MacOS/Keyglow"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+
+# Identidad propia para desarrollo: así no se mezcla con la versión instalada
+# (macOS guarda el permiso de Monitorización de entrada por identificador).
+PLIST="$APP/Contents/Info.plist"
+/usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier io.github.keyglow.dev" \
+    -c "Set :CFBundleName Keyglow Dev" -c "Set :CFBundleDisplayName Keyglow Dev" "$PLIST"
+
+# Que Spotlight no indexe las compilaciones (evita ver varias "Keyglow" con ⌘Espacio).
+touch build/.metadata_never_index
 # Firma: un certificado estable hace que macOS recuerde el permiso de
 # Monitorización de entrada entre compilaciones. Con firma ad hoc se pierde cada vez.
 IDENTITY="${KEYGLOW_SIGN_IDENTITY:-$(security find-identity -v -p codesigning 2>/dev/null \
