@@ -1,0 +1,7 @@
+{
+  "name": "Océano",
+  "description": "De la espuma turquesa de la superficie al azul profundo, con un pez payaso escondido.",
+  "category": "Ambientes",
+  "gradient": { "direction": "vertical", "colors": ["#B0FFFF", "#00C8FF", "#0060FF", "#0010A0"] },
+  "keys": { "j": "#FF8000" }
+}

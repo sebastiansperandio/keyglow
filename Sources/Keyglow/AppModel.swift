@@ -7,6 +7,7 @@ struct Profile: Codable, Identifiable, Equatable {
     let id: Int                     // 1–3 (Fn+F1…F3)
     var colors: KeyColors
     var brightness = 100            // 0–100
+    var theme: String?              // nombre del tema aplicado, si hay uno
     var saved: KeyColors?           // lo último que guardamos en el teclado
     var savedBrightness: Int?
 
@@ -27,6 +28,7 @@ struct Profile: Codable, Identifiable, Equatable {
         id = try c.decode(Int.self, forKey: .id)
         colors = try c.decode(KeyColors.self, forKey: .colors)
         brightness = try c.decodeIfPresent(Int.self, forKey: .brightness) ?? 100
+        theme = try c.decodeIfPresent(String.self, forKey: .theme)
         saved = try c.decodeIfPresent(KeyColors.self, forKey: .saved)
         savedBrightness = try c.decodeIfPresent(Int.self, forKey: .savedBrightness)
     }
@@ -57,10 +59,24 @@ final class AppModel {
     var toast: Toast?
     var hoveredKey: UInt8?
     var needsPermission = false
+    /// Convertir los colores de pantalla (sRGB) a la escala lineal de los LEDs.
+    var colorCorrection = UserDefaults.standard.object(forKey: "colorCorrection") as? Bool ?? true {
+        didSet {
+            UserDefaults.standard.set(colorCorrection, forKey: "colorCorrection")
+            if isPreviewing, let device { device.preview(previewFrame()) }
+        }
+    }
     var legends = KeyLegends.current()
 
-    private var undoStack: [Int: [KeyColors]] = [:]
-    private var redoStack: [Int: [KeyColors]] = [:]
+    /// Estado que se puede deshacer: los colores y el tema aplicado.
+    private struct Snapshot { var colors: KeyColors; var theme: String? }
+    private var undoStack: [Int: [Snapshot]] = [:]
+    private var redoStack: [Int: [Snapshot]] = [:]
+    private var snapshot: Snapshot { Snapshot(colors: currentColors, theme: profiles[selection - 1].theme) }
+    private func restore(_ s: Snapshot) {
+        profiles[selection - 1].theme = s.theme
+        currentColors = s.colors
+    }
 
     @ObservationIgnored private var device: AlloyFPSDevice?
     /// El teclado está mostrando una versión temporal (modo directo).
@@ -133,7 +149,7 @@ final class AppModel {
 
     /// Llamar antes de un cambio para poder deshacerlo.
     func checkpoint() {
-        undoStack[selection, default: []].append(currentColors)
+        undoStack[selection, default: []].append(snapshot)
         if undoStack[selection]!.count > 100 { undoStack[selection]!.removeFirst() }
         redoStack[selection] = []
     }
@@ -175,6 +191,54 @@ final class AppModel {
         remember(brush)
     }
 
+    /// Carga un tema en el perfil seleccionado (sin guardar: se puede ajustar y deshacer).
+    func applyTheme(_ name: String, colors: KeyColors) {
+        checkpoint()
+        profiles[selection - 1].theme = name
+        currentColors = colors
+        show("«\(name)» cargado · Guárdalo para dejarlo en el teclado", symbol: "paintpalette.fill")
+    }
+
+    /// Pinta el teclado a partir de una imagen. Devuelve `false` si no se pudo leer.
+    @discardableResult
+    func applyImage(_ url: URL) -> Bool {
+        guard let colors = ImageSampler.colors(from: url) else {
+            show("No se pudo leer la imagen", symbol: "exclamationmark.triangle.fill")
+            return false
+        }
+        checkpoint()
+        profiles[selection - 1].theme = nil
+        var merged = currentColors
+        merged.merge(colors) { $1 }
+        currentColors = merged
+        show("Imagen aplicada · Guárdala para dejarla en el teclado", symbol: "photo.fill")
+        return true
+    }
+
+    var showingThemes = false
+
+    /// Tema aplicado al perfil seleccionado, si existe en la biblioteca.
+    var currentTheme: ThemeLibrary.Entry? {
+        profiles[selection - 1].theme.flatMap { name in ThemeLibrary.all.first { $0.theme.name == name } }
+    }
+
+    /// El perfil tiene un tema pero se cambiaron colores después de aplicarlo.
+    var currentThemeModified: Bool {
+        guard let entry = currentTheme else { return false }
+        return entry.colors != currentColors
+    }
+
+    func restoreTheme() {
+        guard let entry = currentTheme else { return }
+        applyTheme(entry.theme.name, colors: entry.colors)
+    }
+
+    func removeThemeLabel() {
+        checkpoint()
+        profiles[selection - 1].theme = nil
+        persist()
+    }
+
     func turnOffAll() {
         checkpoint()
         currentColors = AlloyFPSLayout.solid(.off)
@@ -182,14 +246,14 @@ final class AppModel {
 
     func undo() {
         guard let previous = undoStack[selection]?.popLast() else { return }
-        redoStack[selection, default: []].append(currentColors)
-        currentColors = previous
+        redoStack[selection, default: []].append(snapshot)
+        restore(previous)
     }
 
     func redo() {
         guard let next = redoStack[selection]?.popLast() else { return }
-        undoStack[selection, default: []].append(currentColors)
-        currentColors = next
+        undoStack[selection, default: []].append(snapshot)
+        restore(next)
     }
 
     private func remember(_ color: RGB) {
@@ -212,7 +276,7 @@ final class AppModel {
         }
         let colors = currentColors
         let brightness = self.brightness
-        device.write(profile: profile, colors: colors, brightness: brightness) { [weak self] result in
+        device.write(profile: profile, colors: hardwareColors(colors), brightness: brightness) { [weak self] result in
             guard let self else { return }
             self.isSaving = false
             switch result {
@@ -287,7 +351,7 @@ final class AppModel {
               let savedBrightness = profiles[active - 1].savedBrightness, savedBrightness < 100
         else { return }
         boostedProfile = active
-        device.setBrightness(profile: active, savedColors: saved, brightness: 100)
+        device.setBrightness(profile: active, savedColors: hardwareColors(saved), brightness: 100)
     }
 
     /// Devuelve al perfil su brillo guardado, si se lo habíamos subido.
@@ -296,7 +360,7 @@ final class AppModel {
         boostedProfile = nil
         guard let saved = profiles[profile - 1].saved,
               let savedBrightness = profiles[profile - 1].savedBrightness else { return }
-        device.setBrightness(profile: profile, savedColors: saved, brightness: savedBrightness, wait: wait)
+        device.setBrightness(profile: profile, savedColors: hardwareColors(saved), brightness: savedBrightness, wait: wait)
     }
 
     /// Brillo que tiene ahora el teclado: el del perfil activo, si lo guardamos desde la app.
@@ -309,14 +373,21 @@ final class AppModel {
     /// El teclado aplica su propio brillo a la vista previa, así que escalamos los
     /// colores para que el resultado se parezca al brillo elegido.
     private func previewFrame() -> KeyColors {
+        let colors = hardwareColors(currentColors)
         let hardware = keyboardBrightness
-        guard hardware > 0, brightness < hardware else { return currentColors }
+        guard hardware > 0, brightness < hardware else { return colors }
+        // El brillo escala la luz, así que se aplica después de la corrección (en escala lineal).
         let factor = Double(brightness) / Double(hardware)
-        return currentColors.mapValues { c in
+        return colors.mapValues { c in
             RGB(UInt8((Double(c.r) * factor).rounded()),
                 UInt8((Double(c.g) * factor).rounded()),
                 UInt8((Double(c.b) * factor).rounded()))
         }
+    }
+
+    /// Colores tal como se mandan al teclado. En la app se guardan los de pantalla.
+    private func hardwareColors(_ colors: KeyColors) -> KeyColors {
+        colorCorrection ? colors.ledCorrected : colors
     }
 
     /// Si el brillo elegido supera el del teclado, la vista previa no puede mostrarlo

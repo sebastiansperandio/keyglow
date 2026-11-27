@@ -1,0 +1,15 @@
+{
+  "name": "Pac-Man Inspiration",
+  "description": "Laberinto azul sobre negro, Pac-Man comiendo puntos, los cuatro fantasmas y cerezas en el teclado numérico.",
+  "category": "Juegos",
+  "background": "#000000",
+  "rows": ["#1E1EFF", null, null, null, null, "#1E1EFF"],
+  "zones": { "arrows": "#FFE000" },
+  "keys": {
+    "grave": "#1E1EFF", "tab": "#1E1EFF", "caps": "#1E1EFF", "lshift": "#1E1EFF",
+    "backspace": "#1E1EFF", "enter": "#1E1EFF", "nonushash": "#1E1EFF", "rshift": "#1E1EFF",
+    "s": "#FFE000", "f": "#FFB89A", "h": "#FFB89A", "k": "#FFB89A", "semicolon": "#FFFFFF",
+    "y": "#FF0000", "u": "#FF9CF0", "i": "#00FFFF", "o": "#FFA040",
+    "num4": "#FF0000", "num6": "#FF0000", "num8": "#00C000"
+  }
+}

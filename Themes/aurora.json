@@ -1,0 +1,6 @@
+{
+  "name": "Aurora",
+  "description": "Aurora boreal en diagonal: verde, turquesa, violeta y magenta.",
+  "category": "Ambientes",
+  "gradient": { "direction": "diagonal", "colors": ["#00FF8C", "#00C8C8", "#5A3CFF", "#C83CFF"] }
+}

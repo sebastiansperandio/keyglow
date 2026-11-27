@@ -70,6 +70,18 @@ import Testing
         #expect(orphans.isEmpty, "Teclas sin zona: \(orphans)")
     }
 
+    @Test func ledCorrectionScalesBrightnessAndKeepsHue() {
+        #expect(RGB(0, 255, 128).ledCorrected == RGB(0, 255, 128))   // a pleno brillo no cambia
+        #expect(RGB(128, 128, 128).ledCorrected == RGB(56, 56, 56))   // gris medio → 22 % de luz
+        #expect(RGB(1, 2, 3).ledCorrected == RGB(1, 1, 1))            // nunca apaga un canal encendido
+        // Conserva el tono: el piso marrón sigue siendo marrón (verde/rojo ≈ 0,33), no rojo.
+        let floor = RGB(0x8A, 0x2E, 0).ledCorrected
+        #expect(abs(Double(floor.g) / Double(floor.r) - 46.0 / 138.0) < 0.03)
+        // Los dos verdes del tubo y los marrones del piso de Mario deben quedar bien separados.
+        #expect(RGB(0, 0xA0, 0).ledCorrected.g < RGB(0, 0xE0, 0).ledCorrected.g / 2)
+        #expect(RGB(0x8A, 0x2E, 0).ledCorrected.r < RGB(0xE0, 0x5A, 0).ledCorrected.r / 2)
+    }
+
     @Test func parsesProfileSwitchEvents() {
         #expect(FPSProtocol.parseProfileSwitch([0x09, 0x04, 0x04, 0x02, 0x01, 0x00, 0x14, 0x01, 0x00]) == 2)
         #expect(FPSProtocol.parseProfileSwitch([0x09, 0x04, 0x04, 0x03, 0x01, 0x00, 0x1E, 0x01, 0x00]) == 3)

@@ -21,6 +21,8 @@ struct InspectorView: View {
     var body: some View {
         @Bindable var model = model
         Form {
+            ThemeSection()
+
             Section("Color") {
                 ColorPicker("Pincel", selection: Binding(
                     get: { Color(model.brush) },
@@ -105,5 +107,63 @@ struct InspectorView: View {
             }
         }
         .formStyle(.grouped)
+    }
+}
+
+/// El tema del perfil, siempre a la vista: es lo que le da sentido a los colores del teclado.
+private struct ThemeSection: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        Section("Tema") {
+            if let entry = model.currentTheme {
+                VStack(alignment: .leading, spacing: 8) {
+                    MiniKeyboard(colors: entry.colors)
+                        .frame(height: 86)
+                        .shadow(color: .black.opacity(0.2), radius: 4, y: 2)
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(entry.theme.name)
+                            .font(.headline)
+                            .lineLimit(2)
+                        Spacer(minLength: 4)
+                        if model.currentThemeModified {
+                            Text("Modificado")
+                                .font(.caption2.weight(.medium))
+                                .padding(.horizontal, 6).padding(.vertical, 2)
+                                .background(.orange.opacity(0.18), in: Capsule())
+                                .foregroundStyle(.orange)
+                        }
+                    }
+                    Text(entry.theme.description)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                    HStack {
+                        if model.currentThemeModified {
+                            Button("Restaurar", action: model.restoreTheme)
+                                .help("Volver a los colores originales del tema")
+                        }
+                        Button("Cambiar…") { model.showingThemes = true }
+                        Spacer()
+                        Button {
+                            model.removeThemeLabel()
+                        } label: {
+                            Image(systemName: "xmark")
+                        }
+                        .buttonStyle(.borderless)
+                        .help("Quitar el tema de este perfil (los colores quedan)")
+                    }
+                    .controlSize(.small)
+                }
+                .padding(.vertical, 4)
+            } else {
+                Button {
+                    model.showingThemes = true
+                } label: {
+                    Label("Elegir un tema…", systemImage: "paintpalette")
+                }
+                .help("Minecraft, Mario, GTA y más (⌘T)")
+            }
+        }
     }
 }

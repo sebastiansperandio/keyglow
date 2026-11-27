@@ -1,0 +1,14 @@
+{
+  "name": "Mario Bros. Inspiration",
+  "description": "Cielo azul con nubes, bloques «?» flotando, ladrillos y un tubo verde en el teclado numérico.",
+  "category": "Juegos",
+  "background": "#3C8CFF",
+  "rows": [null, null, null, null, "#E05A00", "#8A2E00"],
+  "keys": {
+    "f2": "#FFFFFF", "f3": "#FFFFFF", "f9": "#FFFFFF", "f10": "#FFFFFF",
+    "4": "#FFB000", "6": "#FFB000", "8": "#FFB000",
+    "s": "#FF0000", "x": "#0030FF", "k": "#8B3A00", "y": "#FFE600",
+    "num*": "#00E000", "num-": "#00E000",
+    "num9": "#00A000", "num+": "#00A000", "num6": "#00A000", "num3": "#00A000", "numenter": "#00A000"
+  }
+}

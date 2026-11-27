@@ -1,0 +1,12 @@
+{
+  "name": "Matrix Inspiration",
+  "description": "Lluvia de código verde cayendo en columnas sobre un fondo oscuro.",
+  "category": "Películas",
+  "background": "#004400",
+  "keys": {
+    "f2": "#004D00", "3": "#008F11", "e": "#00C81E", "d": "#00FF41", "c": "#B6FFB6",
+    "f7": "#004D00", "8": "#008F11", "i": "#00C81E", "k": "#00FF41", "comma": "#B6FFB6",
+    "num/": "#008F11", "num8": "#00C81E", "num5": "#00FF41", "num2": "#B6FFB6",
+    "q": "#00FF41", "h": "#008F11", "pause": "#00C81E", "p": "#00FF41", "del": "#008F11", "minus": "#00C81E"
+  }
+}

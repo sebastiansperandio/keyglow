@@ -13,7 +13,11 @@ App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FP
 - **Colores por tecla** guardados en los 3 perfiles del teclado (Fn+F1, Fn+F2, Fn+F3).
 - **Vista previa en vivo:** ves cada cambio en el teclado mientras pintas, antes de guardarlo.
 - **Brillo por perfil**, con cualquier valor de 5 a 100 % (con Fn+↑/↓ el teclado solo tiene 4 niveles).
-- **Zonas rápidas:** WASD, letras, números, símbolos, F1–F12, modificadores, navegación, flechas y teclado numérico.
+- **Temas:** Minecraft, Mario Bros., GTA Vice City, Cyberpunk 2077, Fortnite, Pac-Man, Zelda, Valorant, Counter-Strike y Matrix *Inspiration*, más ambientes como Fuego, Océano y Aurora. Cada uno combina los colores del juego con sus teclas importantes.
+- **El tema siempre a la vista:** la vista previa del tema del perfil queda en el panel lateral, con la opción de restaurarlo si lo modificaste.
+- **Desde una imagen:** elige o arrastra una imagen y cada tecla toma el color de lo que queda debajo.
+- **Colores fieles a la pantalla:** la app convierte los colores para que los tonos oscuros no se vean igual de fuertes que los claros, conservando el tono. Esta corrección se calibró fotografiando el teclado (ver `docs/PROTOCOL.md`).
+- **Zonas rápidas:** WASD, letras, números, símbolos, edición, F1–F12, modificadores, navegación, flechas y teclado numérico.
 - **Leyendas según tu distribución de teclado** (Ñ, ¿, Ç…), tomadas de la configuración de macOS.
 - **Sigue al teclado:** si cambias de perfil con Fn+F1/F2/F3, la app se entera.
 - Deshacer y rehacer, colores recientes y ⌥ clic para tomar el color de una tecla.
@@ -40,13 +44,12 @@ La app está firmada y notarizada por Apple. Funciona en Mac con Apple Silicon y
 
 ### Compilar desde el código
 
-Hace falta Xcode 16 o posterior (Swift 6). La compilación local se llama **Keyglow Dev** y usa otro identificador, para no mezclarse con la versión instalada.
+Hace falta Xcode 16 o posterior (Swift 6). La compilación local se llama **Keyglow Dev** (queda en `build/` y aparece en Spotlight como "Keyglow Dev") y usa otro identificador, para no mezclarse con la versión instalada. Necesita su propio permiso de Monitorización de entrada.
 
 ```sh
 git clone https://github.com/sebastiansperandio/keyglow.git
 cd keyglow
-scripts/build-app.sh
-open build/Keyglow.app
+scripts/build-app.sh --open
 ```
 
 **Permiso:** la primera vez, macOS pide permiso de **Monitorización de entrada** (Ajustes del Sistema → Privacidad y seguridad). Es necesario porque el teclado se comunica por la misma interfaz USB que usa para las teclas. Keyglow solo interpreta los mensajes de cambio de perfil: **no registra lo que escribes**.
@@ -75,7 +78,9 @@ Para la vista previa usa el "modo directo" del teclado, que muestra colores sin 
 | `Tests/AlloyFPSKitTests` | Tests del protocolo (`swift test`). |
 | `tools/calibrate.swift` | Calibración: enciende un LED por vez y registra qué tecla es. |
 | `tools/probe.py` | Herramienta de exploración del protocolo (Python + hidapi). |
+| `tools/camcal.py` | Calibración de color con una cámara: muestra patrones, los fotografía y mide cómo se ven. |
 | `scripts/` | Compilar la app (`build-app.sh`), publicar una versión firmada y notarizada (`release.sh`) y generar el ícono (`make-icon.swift`). |
+| `Themes/` | Temas incluidos en la app (JSON, ver `docs/THEMES.md`). |
 | `calibration/` | Resultado de la calibración (posición de cada LED → tecla). |
 | `docs/PROTOCOL.md` | Protocolo documentado. |
 
@@ -83,6 +88,7 @@ Para la vista previa usa el "modo directo" del teclado, que muestra colores sin 
 
 Lo que más falta:
 
+- **Temas nuevos:** son archivos JSON en `Themes/`, sin necesidad de saber Swift. El formato y los consejos están en [`docs/THEMES.md`](docs/THEMES.md).
 - **Efectos animados:** ola, respiración, ciclo de color y reactivos. Ya se sabe dónde va el modo, pero faltan los parámetros (ver `docs/PROTOCOL.md`).
 - **Layout ANSI:** si tienes la versión ANSI del teclado, corre la calibración y abre un PR con el JSON generado:
   ```sh

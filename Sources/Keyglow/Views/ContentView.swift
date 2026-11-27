@@ -17,10 +17,18 @@ struct ContentView: View {
                         .inspectorColumnWidth(min: 260, ideal: 280, max: 340)
                 }
         }
+        .sheet(isPresented: $model.showingThemes) {
+            ThemesView()
+        }
         .navigationTitle("Perfil \(model.selection)")
         .navigationSubtitle(subtitle)
         .toolbar {
             ToolbarItemGroup(placement: .primaryAction) {
+                Button { model.showingThemes = true } label: {
+                    Label("Temas", systemImage: "paintpalette")
+                }
+                .help("Elegir un tema o pintar desde una imagen (⌘T)")
+
                 Toggle(isOn: $model.livePreview) {
                     Label("Vista previa en vivo", systemImage: "eye")
                 }
@@ -46,6 +54,7 @@ struct ContentView: View {
 
 private struct EditorView: View {
     @Environment(AppModel.self) private var model
+    @State private var dropTargeted = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -58,6 +67,21 @@ private struct EditorView: View {
             KeyboardCanvas()
                 .padding(28)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .dropDestination(for: URL.self) { urls, _ in
+                    guard let url = urls.first else { return false }
+                    return model.applyImage(url)
+                } isTargeted: { dropTargeted = $0 }
+                .overlay {
+                    if dropTargeted {
+                        RoundedRectangle(cornerRadius: 16, style: .continuous)
+                            .strokeBorder(Color.accentColor, style: StrokeStyle(lineWidth: 2, dash: [8, 6]))
+                            .padding(12)
+                            .overlay(Label("Suelta la imagen para pintar el teclado", systemImage: "photo")
+                                .font(.headline)
+                                .padding(10)
+                                .background(.regularMaterial, in: Capsule()))
+                    }
+                }
 
             ActionBar(hint: hint)
         }

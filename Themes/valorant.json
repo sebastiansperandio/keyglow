@@ -1,0 +1,12 @@
+{
+  "name": "Valorant Inspiration",
+  "description": "Rojo característico con las habilidades (Q, E, C, X) y las armas (1–4) en blanco.",
+  "category": "Juegos",
+  "background": "#FF2A3D",
+  "rows": ["#FFFFFF"],
+  "zones": { "navigation": "#00C8B4", "arrows": "#00C8B4", "numpad": "#00C8B4" },
+  "keys": {
+    "q": "#FFFFFF", "e": "#FFFFFF", "c": "#FFFFFF", "x": "#FFFFFF",
+    "1": "#FFE8D6", "2": "#FFE8D6", "3": "#FFE8D6", "4": "#FFE8D6"
+  }
+}

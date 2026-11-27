@@ -22,7 +22,7 @@ ARCHS=(--arch arm64 --arch x86_64)
 swift build -c release "${ARCHS[@]}" --product Keyglow
 BIN="$(swift build -c release "${ARCHS[@]}" --show-bin-path)/Keyglow"
 
-OUT="build/release"
+OUT="build/release.noindex"   # .noindex: fuera de Spotlight
 APP="$OUT/Keyglow.app"
 ZIP="$OUT/Keyglow-$VERSION.zip"
 rm -rf "$OUT"
@@ -30,6 +30,7 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BIN" "$APP/Contents/MacOS/Keyglow"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+cp -R Themes "$APP/Contents/Resources/Themes"
 
 echo "→ Firmando con Developer ID…"
 codesign --force --options runtime --timestamp --sign "$IDENTITY" "$APP"

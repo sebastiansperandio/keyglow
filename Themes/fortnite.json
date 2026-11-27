@@ -1,0 +1,6 @@
+{
+  "name": "Fortnite Inspiration",
+  "description": "Las rarezas del botín fila por fila: mítico, legendario, épico, raro, poco común y común.",
+  "category": "Juegos",
+  "rows": ["#FFD000", "#FF7A00", "#B13BFF", "#1E90FF", "#3CDC28", "#A0A0A0"]
+}

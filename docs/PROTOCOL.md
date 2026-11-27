@@ -67,6 +67,17 @@ Lo obtuvimos con `tools/calibrate.swift`: encendimos una posición por vez y le�
 
 El formato del Alloy Elite (OpenRGB) **no** sirve en este teclado: allí `0x01` es "estático" y en el FPS es "ciclo de color".
 
+## Color
+
+Medido con una cámara (Logitech BRIO, exposición y balance de blancos manuales) en una habitación a oscuras, con `tools/camcal.py`:
+
+- Rojo y verde responden casi lineal al valor. El azul es más curvo: con la mitad del valor da alrededor de un cuarto de luz.
+- El blanco (255, 255, 255) tira a azul.
+- Mandar los colores de pantalla sin corregir da el **tono** correcto, pero comprime el **brillo**: los colores oscuros se ven casi tan fuertes como los claros.
+- Aplicar la curva sRGB a cada canal arregla el brillo, pero desplaza los naranjas hacia el rojo.
+- **Lo que funciona: aplicar la curva solo a la intensidad y conservar la proporción entre canales.** En el tema de Mario, ladrillo y piso quedan en 21° y 14° de tono (objetivo 24° y 20°), con un contraste de brillo de 1,68 (objetivo 1,62). Es lo que hace `RGB.ledCorrected`.
+- La luz sale sobre todo por la leyenda de cada tecla y por una línea en su borde inferior, que se mezcla con la de las teclas vecinas.
+
 ## Pendiente
 
 - Velocidad, dirección y colores de ola, respiración y ciclo. También los efectos reactivos (trigger, explosión).

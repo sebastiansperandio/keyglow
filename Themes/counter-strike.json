@@ -1,0 +1,10 @@
+{
+  "name": "Counter-Strike Inspiration",
+  "description": "Terroristas en naranja a la izquierda, antiterroristas en azul a la derecha. B (comprar), E (usar) y WASD resaltadas.",
+  "category": "Juegos",
+  "gradient": { "direction": "horizontal", "colors": ["#FF8A00", "#0060FF"], "smooth": false },
+  "keys": {
+    "w": "#FFFFFF", "a": "#FFFFFF", "s": "#FFFFFF", "d": "#FFFFFF",
+    "b": "#00FF40", "e": "#FFD400"
+  }
+}

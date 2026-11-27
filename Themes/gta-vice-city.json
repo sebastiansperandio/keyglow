@@ -1,0 +1,10 @@
+{
+  "name": "GTA Vice City Inspiration",
+  "description": "Atardecer de Miami en rosa, violeta y cian. WASD, F (subir al auto), Tab (armas) y M (mapa) resaltadas.",
+  "category": "Juegos",
+  "gradient": { "direction": "horizontal", "colors": ["#FF2E97", "#B23CFF", "#00D5FF"] },
+  "keys": {
+    "w": "#FFFFFF", "a": "#FFFFFF", "s": "#FFFFFF", "d": "#FFFFFF",
+    "f": "#FFD400", "tab": "#FF7A00", "m": "#00FF6A"
+  }
+}

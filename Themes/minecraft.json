@@ -1,0 +1,15 @@
+{
+  "name": "Minecraft Inspiration",
+  "description": "Cielo, pasto, tierra y piedra con minerales. Los números son la barra de objetos y el teclado numérico, una cara de Creeper.",
+  "category": "Juegos",
+  "rows": ["#2B9BFF", "#2FD11B", "#7A3300", "#6A2C00", "#505050", "#1E1E1E"],
+  "zones": { "numpad": "#00C800" },
+  "keys": {
+    "1": "#B5651D", "2": "#8C8C8C", "3": "#E3C08A", "4": "#FFC800", "5": "#00F0FF",
+    "6": "#FF1010", "7": "#00FF50", "8": "#1E3CFF", "9": "#7A3BFF",
+    "w": "#FFFFFF", "a": "#FFFFFF", "s": "#FFFFFF", "d": "#FFFFFF",
+    "x": "#00F0FF", "c": "#FF1010", "b": "#000000", "comma": "#E3C08A", "h": "#FFC800",
+    "numlock": "#000000", "num-": "#000000", "num8": "#000000", "num9": "#000000",
+    "num4": "#000000", "num5": "#000000", "num6": "#000000", "num1": "#000000", "num3": "#000000"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Cyberpunk 2077 Inspiration",
+  "description": "Amarillo neón con cian y rojo de Night City.",
+  "category": "Juegos",
+  "background": "#FFE600",
+  "rows": ["#00F0FF"],
+  "zones": {
+    "numbers": "#FF003C", "numpad": "#FF003C",
+    "modifiers": "#00F0FF", "navigation": "#00F0FF", "arrows": "#00F0FF", "wasd": "#00F0FF"
+  }
+}

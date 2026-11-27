@@ -57,11 +57,16 @@ private struct KeyglowCommands: Commands {
                     .keyboardShortcut(KeyEquivalent(Character("\(p)")))
             }
             Divider()
+            Button("Temas…") { model.showingThemes = true }
+                .keyboardShortcut("t")
+            Divider()
             Button("Activar en el teclado", action: model.activate)
                 .keyboardShortcut(.return)
                 .disabled(!model.isConnected)
             Toggle("Vista previa en vivo", isOn: Binding(get: { model.livePreview }, set: { model.livePreview = $0 }))
                 .keyboardShortcut("p", modifiers: [.command, .shift])
+            Toggle("Ajustar colores a los LEDs", isOn: Binding(get: { model.colorCorrection },
+                                                              set: { model.colorCorrection = $0 }))
         }
     }
 }

@@ -35,6 +35,12 @@ private struct ProfileRow: View {
                 Text(isActive ? "Fn + F\(profile.id) · Activo" : "Fn + F\(profile.id)")
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                if let theme = profile.theme {
+                    Text(theme)
+                        .font(.caption2)
+                        .foregroundStyle(.tertiary)
+                        .lineLimit(1)
+                }
             }
             Spacer(minLength: 0)
             if profile.hasUnsavedChanges == true {

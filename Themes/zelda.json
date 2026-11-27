@@ -1,0 +1,13 @@
+{
+  "name": "Zelda Inspiration",
+  "description": "Verde de la túnica, la Trifuerza dorada en el centro y el azul del escudo hyliano.",
+  "category": "Juegos",
+  "background": "#00A82D",
+  "rows": ["#FFC800"],
+  "zones": { "navigation": "#1E5AFF", "arrows": "#1E5AFF", "numpad": "#1E5AFF" },
+  "keys": {
+    "6": "#FFC800", "t": "#FFC800", "y": "#FFC800",
+    "f": "#FFC800", "g": "#FFC800", "h": "#FFC800", "j": "#FFC800",
+    "num5": "#FF1E1E"
+  }
+}

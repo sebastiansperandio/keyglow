@@ -1,0 +1,6 @@
+{
+  "name": "Fuego",
+  "description": "Llamas que suben desde un amarillo intenso en la base hasta un rojo profundo arriba.",
+  "category": "Ambientes",
+  "gradient": { "direction": "vertical", "colors": ["#5A0000", "#FF0000", "#FF5A00", "#FFB400"] }
+}
