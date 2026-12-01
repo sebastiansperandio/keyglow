@@ -1,50 +1,50 @@
-<img src="docs/images/icon.png" width="96" alt="Ícono de Keyglow">
+<img src="docs/images/icon.png" width="96" alt="Keyglow icon">
 
 # Keyglow
 
-App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FPS RGB**. Pintas tecla por tecla, eliges el brillo y lo guardas **en la memoria del teclado**: los colores quedan aunque cierres la app o conectes el teclado en otra computadora. No hace falta nada corriendo en segundo plano.
+**English** | [Español](README.es.md)
+
+A native macOS app that controls the lighting of the **HyperX Alloy FPS RGB** keyboard. Paint key by key, pick the brightness and save it **to the keyboard's onboard memory**: your colors stay even after you quit the app or plug the keyboard into another computer. Nothing needs to run in the background.
 
 ![Keyglow](docs/images/keyglow.png)
 
-> **English:** Keyglow is a native macOS app for the HyperX Alloy FPS RGB keyboard. Paint per-key colors, set the brightness and save them to the keyboard's onboard profiles (Fn+F1/F2/F3), so no background process is needed. The USB protocol was reverse-engineered and is documented in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) (in Spanish).
+## Features
 
-## Qué hace
+- **Per-key colors** saved to the keyboard's 3 profiles (Fn+F1, Fn+F2, Fn+F3).
+- **Live preview:** see every change on the keyboard as you paint, before you save it.
+- **Per-profile brightness**, any value from 5 to 100% (Fn+↑/↓ on the keyboard only gives you 4 levels).
+- **Themes:** Minecraft, Super Mario Bros., GTA Vice City, Cyberpunk 2077, Fortnite, Pac-Man, Zelda, Valorant, Counter-Strike and Matrix *inspired*, plus moods like Fire, Ocean and Aurora. Each one combines the game's colors with its important keys.
+- **Your theme always in view:** the preview of the profile's theme stays in the sidebar, with an option to restore it if you've changed it.
+- **From an image:** pick or drop an image and each key takes the color of what's underneath it.
+- **Colors that match the screen:** the app converts colors so that dark shades don't look as bright as light ones, while keeping the hue. This correction was calibrated by photographing the keyboard (see `docs/PROTOCOL.md`).
+- **Quick zones:** WASD, letters, numbers, symbols, editing, F1–F12, modifiers, navigation, arrows and numpad.
+- **Key legends that follow your keyboard layout** (Ñ, ¿, Ç…), taken from your macOS settings.
+- **Follows the keyboard:** if you switch profiles with Fn+F1/F2/F3, the app notices.
+- Undo and redo, recent colors, and ⌥-click to pick a key's color.
 
-- **Colores por tecla** guardados en los 3 perfiles del teclado (Fn+F1, Fn+F2, Fn+F3).
-- **Vista previa en vivo:** ves cada cambio en el teclado mientras pintas, antes de guardarlo.
-- **Brillo por perfil**, con cualquier valor de 5 a 100 % (con Fn+↑/↓ el teclado solo tiene 4 niveles).
-- **Temas:** Minecraft, Mario Bros., GTA Vice City, Cyberpunk 2077, Fortnite, Pac-Man, Zelda, Valorant, Counter-Strike y Matrix *Inspiration*, más ambientes como Fuego, Océano y Aurora. Cada uno combina los colores del juego con sus teclas importantes.
-- **El tema siempre a la vista:** la vista previa del tema del perfil queda en el panel lateral, con la opción de restaurarlo si lo modificaste.
-- **Desde una imagen:** elige o arrastra una imagen y cada tecla toma el color de lo que queda debajo.
-- **Colores fieles a la pantalla:** la app convierte los colores para que los tonos oscuros no se vean igual de fuertes que los claros, conservando el tono. Esta corrección se calibró fotografiando el teclado (ver `docs/PROTOCOL.md`).
-- **Zonas rápidas:** WASD, letras, números, símbolos, edición, F1–F12, modificadores, navegación, flechas y teclado numérico.
-- **Leyendas según tu distribución de teclado** (Ñ, ¿, Ç…), tomadas de la configuración de macOS.
-- **Sigue al teclado:** si cambias de perfil con Fn+F1/F2/F3, la app se entera.
-- Deshacer y rehacer, colores recientes y ⌥ clic para tomar el color de una tecla.
-
-## Compatibilidad
+## Compatibility
 
 | | |
 |---|---|
-| Teclado | HyperX Alloy FPS RGB (USB `0951:16DC`), distribución **ISO** |
-| Sistema | macOS 14 o posterior |
+| Keyboard | HyperX Alloy FPS RGB (USB `0951:16DC`), **ISO** layout |
+| System | macOS 14 or later |
 
-- **Distribución ANSI (EE. UU.):** los colores se guardan igual, pero el dibujo de la app no coincide y la tecla `\` no está mapeada. Ver [Contribuir](#contribuir).
-- **Otros modelos de HyperX** (Alloy Elite, Origins, etc.) usan otros protocolos y **no son compatibles**.
+- **ANSI (US) layout:** colors are saved the same way, but the drawing in the app doesn't match and the `\` key isn't mapped. See [Contributing](#contributing).
+- **Other HyperX models** (Alloy Elite, Origins, etc.) use different protocols and are **not supported**.
 
-## Instalación
+## Installation
 
-### Descargar
+### Download
 
-1. En la [última versión](https://github.com/sebastiansperandio/keyglow/releases/latest), dentro de *Assets*, descarga **`Keyglow-x.y.z.zip`**. No descargues *Source code*: es el código fuente, no la app.
-2. Descomprímelo y mueve **Keyglow.app** a la carpeta Aplicaciones.
-3. Ábrelo.
+1. On the [latest release](https://github.com/sebastiansperandio/keyglow/releases/latest), under *Assets*, download **`Keyglow-x.y.z.zip`**. Don't download *Source code*: that's the source, not the app.
+2. Unzip it and move **Keyglow.app** to your Applications folder.
+3. Open it.
 
-La app está firmada y notarizada por Apple. Funciona en Mac con Apple Silicon y con Intel.
+The app is signed and notarized by Apple. It runs on both Apple Silicon and Intel Macs.
 
-### Compilar desde el código
+### Build from source
 
-Hace falta Xcode 16 o posterior (Swift 6). La compilación local se llama **Keyglow Dev** (queda en `build/` y aparece en Spotlight como "Keyglow Dev") y usa otro identificador, para no mezclarse con la versión instalada. Necesita su propio permiso de Monitorización de entrada.
+You need Xcode 16 or later (Swift 6). The local build is called **Keyglow Dev** (it goes in `build/` and shows up in Spotlight as "Keyglow Dev") and uses a different bundle identifier, so it doesn't get mixed up with the installed version. It needs its own Input Monitoring permission.
 
 ```sh
 git clone https://github.com/sebastiansperandio/keyglow.git
@@ -52,61 +52,61 @@ cd keyglow
 scripts/build-app.sh --open
 ```
 
-**Permiso:** la primera vez, macOS pide permiso de **Monitorización de entrada** (Ajustes del Sistema → Privacidad y seguridad). Es necesario porque el teclado se comunica por la misma interfaz USB que usa para las teclas. Keyglow solo interpreta los mensajes de cambio de perfil: **no registra lo que escribes**.
+**Permission:** the first time, macOS asks for **Input Monitoring** permission (System Settings → Privacy & Security). It's needed because the keyboard talks over the same USB interface it uses for keystrokes. Keyglow only reads the profile-change messages: **it doesn't record what you type**.
 
-Después de dar el permiso, cierra y vuelve a abrir Keyglow.
+After granting the permission, quit and reopen Keyglow.
 
-> **Firma de la app:** si tienes un certificado "Apple Development" en el llavero, el script lo usa para firmar la app y macOS recuerda el permiso entre compilaciones. Sin certificado, la firma es ad hoc y macOS pide el permiso de nuevo en cada compilación.
+> **Code signing:** if you have an "Apple Development" certificate in your keychain, the script uses it to sign the app and macOS remembers the permission between builds. Without a certificate the signature is ad hoc and macOS asks for the permission again on every build.
 
-**OpenRGB:** si está abierto, tiene el teclado tomado en exclusiva y Keyglow no puede conectarse. Ciérralo antes de usar Keyglow.
+**OpenRGB:** while it's open, it holds the keyboard exclusively and Keyglow can't connect. Quit it before using Keyglow.
 
-## Cómo funciona
+## How it works
 
-El teclado guarda 3 perfiles en su memoria. Keyglow le escribe a cada perfil:
+The keyboard stores 3 profiles in its memory. For each profile, Keyglow writes:
 
-- **Los colores de cada tecla.**
-- **Un efecto estático con su brillo.**
+- **The color of every key.**
+- **A static effect with its brightness.**
 
-Para la vista previa usa el "modo directo" del teclado, que muestra colores sin guardarlos. El detalle del protocolo, qué está confirmado y qué falta descifrar está en [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
+For the live preview it uses the keyboard's "direct mode", which shows colors without saving them. The USB protocol was reverse-engineered; the details, what's confirmed and what's still unknown are in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) (in Spanish).
 
-## Estructura
+## Project structure
 
-| Ruta | Contenido |
+| Path | Contents |
 |---|---|
-| `Sources/AlloyFPSKit` | Librería: protocolo USB, layout de teclas y conexión con el teclado. Sin interfaz. |
-| `Sources/Keyglow` | La app SwiftUI. |
-| `Tests/AlloyFPSKitTests` | Tests del protocolo (`swift test`). |
-| `tools/calibrate.swift` | Calibración: enciende un LED por vez y registra qué tecla es. |
-| `tools/probe.py` | Herramienta de exploración del protocolo (Python + hidapi). |
-| `tools/camcal.py` | Calibración de color con una cámara: muestra patrones, los fotografía y mide cómo se ven. |
-| `scripts/` | Compilar la app (`build-app.sh`), publicar una versión firmada y notarizada (`release.sh`) y generar el ícono (`make-icon.swift`). |
-| `Themes/` | Temas incluidos en la app (JSON, ver `docs/THEMES.md`). |
-| `calibration/` | Resultado de la calibración (posición de cada LED → tecla). |
-| `docs/PROTOCOL.md` | Protocolo documentado. |
+| `Sources/AlloyFPSKit` | Library: USB protocol, key layout and keyboard connection. No UI. |
+| `Sources/Keyglow` | The SwiftUI app. |
+| `Tests/AlloyFPSKitTests` | Protocol tests (`swift test`). |
+| `tools/calibrate.swift` | Calibration: lights one LED at a time and records which key it is. |
+| `tools/probe.py` | Protocol exploration tool (Python + hidapi). |
+| `tools/camcal.py` | Color calibration with a camera: shows patterns, photographs them and measures how they look. |
+| `scripts/` | Build the app (`build-app.sh`), publish a signed and notarized release (`release.sh`) and generate the icon (`make-icon.swift`). |
+| `Themes/` | Themes bundled with the app (JSON, see `docs/THEMES.md`). |
+| `calibration/` | Calibration output (position of each LED → key). |
+| `docs/PROTOCOL.md` | Protocol documentation. |
 
-## Contribuir
+## Contributing
 
-Lo que más falta:
+What's needed most:
 
-- **Temas nuevos:** son archivos JSON en `Themes/`, sin necesidad de saber Swift. El formato y los consejos están en [`docs/THEMES.md`](docs/THEMES.md).
-- **Efectos animados:** ola, respiración, ciclo de color y reactivos. Ya se sabe dónde va el modo, pero faltan los parámetros (ver `docs/PROTOCOL.md`).
-- **Layout ANSI:** si tienes la versión ANSI del teclado, corre la calibración y abre un PR con el JSON generado:
+- **New themes:** they're JSON files in `Themes/`, no Swift required. The format and tips are in [`docs/THEMES.md`](docs/THEMES.md) (in Spanish).
+- **Animated effects:** wave, breathing, color cycle and reactive. We know where the mode goes, but the parameters are still missing (see `docs/PROTOCOL.md`).
+- **ANSI layout:** if you have the ANSI version of the keyboard, run the calibration and open a PR with the generated JSON:
   ```sh
   swift tools/calibrate.swift
   ```
-  Se enciende una tecla por vez y presionas la que se iluminó. Tarda unos 10 minutos.
+  One key lights up at a time and you press the one that lit up. It takes about 10 minutes.
 
-## Créditos
+## Credits
 
-- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB): referencia para el modo directo de este teclado.
-- [Grabulosaure/hyperx_alloy_fps_rgb](https://github.com/Grabulosaure/hyperx_alloy_fps_rgb): captura anotada del software oficial, clave para entender los perfiles.
+- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB): reference for this keyboard's direct mode.
+- [Grabulosaure/hyperx_alloy_fps_rgb](https://github.com/Grabulosaure/hyperx_alloy_fps_rgb): annotated capture of the official software, key to understanding the profiles.
 
-El mapa de LEDs y el resto del protocolo se obtuvieron con pruebas propias.
+The LED map and the rest of the protocol were worked out through our own testing.
 
-## Aviso
+## Disclaimer
 
-Proyecto independiente, sin relación con HyperX, HP ni Kingston. "HyperX" y "Alloy" son marcas de sus respectivos dueños. Keyglow solo envía comandos de iluminación y no modifica el firmware, pero lo usas bajo tu propia responsabilidad.
+Independent project, not affiliated with HyperX, HP or Kingston. "HyperX" and "Alloy" are trademarks of their respective owners. Keyglow only sends lighting commands and doesn't modify the firmware, but you use it at your own risk.
 
-## Licencia
+## License
 
 [MIT](LICENSE)
