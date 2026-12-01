@@ -1,0 +1,12 @@
+{
+  "name": "League of Legends Inspiration",
+  "description": "Azul hextech con dorado: habilidades (Q W E R) en dorado, hechizos (D F) en celeste, ítems en 1–7 y B para volver a la base.",
+  "category": "Juegos",
+  "background": "#082468",
+  "rows": ["#0AC8B9"],
+  "keys": {
+    "q": "#FFB400", "w": "#FFB400", "e": "#FFB400", "r": "#FFB400", "d": "#00D8FF", "f": "#00D8FF",
+    "1": "#7A5010", "2": "#7A5010", "3": "#7A5010", "5": "#7A5010", "6": "#7A5010", "7": "#7A5010",
+    "4": "#FFE000", "b": "#3C8CFF", "p": "#FFB400"
+  }
+}

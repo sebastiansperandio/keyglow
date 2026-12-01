@@ -1,0 +1,11 @@
+{
+  "name": "Bosque",
+  "description": "Copas verdes que se oscurecen hacia el suelo, con troncos marrones y un par de hongos.",
+  "category": "Ambientes",
+  "gradient": { "direction": "vertical", "colors": ["#8CFF3C", "#20C000", "#0A6A00"] },
+  "rows": [null, null, null, null, null, "#5A2A00"],
+  "keys": {
+    "s": "#8A4A10", "x": "#8A4A10", "h": "#8A4A10", "n": "#8A4A10", "semicolon": "#8A4A10",
+    "period": "#8A4A10", "c": "#FF2020", "slash": "#FF2020"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Arcoíris",
+  "description": "Todos los colores del arcoíris de izquierda a derecha.",
+  "category": "Ambientes",
+  "gradient": { "direction": "horizontal", "colors": ["#FF0000", "#FF8000", "#FFFF00", "#00FF00", "#0080FF", "#8000FF"] }
+}

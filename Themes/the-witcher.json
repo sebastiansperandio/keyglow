@@ -1,0 +1,11 @@
+{
+  "name": "The Witcher Inspiration",
+  "description": "Rojo oscuro con las cinco señales en 1–5 (Aard, Yrden, Igni, Quen, Axii), Q para lanzarlas y el medallón del lobo en el teclado numérico.",
+  "category": "Juegos",
+  "background": "#600000",
+  "zones": { "numpad": "#C0C0C0" },
+  "keys": {
+    "1": "#2878FF", "2": "#A020FF", "3": "#FF4000", "4": "#FFD000", "5": "#20E040", "q": "#FFFFFF",
+    "e": "#FFFFFF", "num7": "#FF0000", "num9": "#FF0000", "num5": "#000000"
+  }
+}

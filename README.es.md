@@ -13,7 +13,7 @@ App nativa para macOS que controla la iluminación del teclado **HyperX Alloy FP
 - **Colores por tecla** guardados en los 3 perfiles del teclado (Fn+F1, Fn+F2, Fn+F3).
 - **Vista previa en vivo:** ves cada cambio en el teclado mientras pintas, antes de guardarlo.
 - **Brillo por perfil**, con cualquier valor de 5 a 100 % (con Fn+↑/↓ el teclado solo tiene 4 niveles).
-- **Temas:** Minecraft, Mario Bros., GTA Vice City, Cyberpunk 2077, Fortnite, Pac-Man, Zelda, Valorant, Counter-Strike y Matrix *Inspiration*, más ambientes como Fuego, Océano y Aurora. Cada uno combina los colores del juego con sus teclas importantes.
+- **Temas:** más de 40, *inspirados* en juegos (Minecraft, Mario Bros., League of Legends, Valorant, Counter-Strike, Tetris, Pokémon, Elden Ring…), películas y series (Stranger Things, Star Wars, Matrix, Tron, Los Simpsons…) y ambientes como Fuego, Océano, Atardecer o Navidad. Cada uno combina los colores del juego o la película con sus teclas importantes.
 - **El tema siempre a la vista:** la vista previa del tema del perfil queda en el panel lateral, con la opción de restaurarlo si lo modificaste.
 - **Desde una imagen:** elige o arrastra una imagen y cada tecla toma el color de lo que queda debajo.
 - **Colores fieles a la pantalla:** la app convierte los colores para que los tonos oscuros no se vean igual de fuertes que los claros, conservando el tono. Esta corrección se calibró fotografiando el teclado (ver `docs/PROTOCOL.md`).

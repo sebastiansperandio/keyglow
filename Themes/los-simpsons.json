@@ -1,0 +1,15 @@
+{
+  "name": "Los Simpsons Inspiration",
+  "description": "El cielo celeste con nubes de la apertura, el amarillo de la familia abajo y una dona rosa en el teclado numérico.",
+  "category": "Películas y series",
+  "background": "#3CA0FF",
+  "rows": [null, null, null, null, "#FFD90F", "#FFD90F"],
+  "zones": { "numpad": "#FF5AB4" },
+  "keys": {
+    "f2": "#FFFFFF", "f3": "#FFFFFF", "f4": "#FFFFFF", "w": "#FFFFFF", "e": "#FFFFFF",
+    "3": "#FFFFFF", "o": "#FFFFFF", "p": "#FFFFFF", "lbracket": "#FFFFFF", "0": "#FFFFFF",
+    "ins": "#FFFFFF", "home": "#FFFFFF", "num5": "#000000", "numlock": "#000000", "num/": "#000000",
+    "num*": "#000000", "num-": "#000000", "num0": "#000000", "num.": "#000000",
+    "numenter": "#000000", "num+": "#000000", "num8": "#FFE000", "num3": "#00C8FF"
+  }
+}

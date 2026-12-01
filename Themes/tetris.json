@@ -1,0 +1,17 @@
+{
+  "name": "Tetris Inspiration",
+  "description": "Piezas apiladas en las filas de abajo, una T cayendo y una I cayendo por el teclado numérico, con los 7 colores clásicos.",
+  "category": "Juegos",
+  "background": "#000000",
+  "keys": {
+    "lctrl": "#FF9000", "lwin": "#FF9000", "lalt": "#0030FF", "space": "#00F0F0", "altgr": "#00F000",
+    "fn": "#00F000", "menu": "#F00000", "rctrl": "#F00000", "left": "#F0F000", "down": "#F0F000",
+    "right": "#A000F0", "num0": "#0030FF", "num.": "#A000F0", "lshift": "#FF9000",
+    "nonusbackslash": "#0030FF", "z": "#0030FF", "x": "#0030FF", "v": "#F0F000", "b": "#F0F000",
+    "n": "#00F000", "m": "#A000F0", "comma": "#A000F0", "period": "#A000F0", "slash": "#F00000",
+    "rshift": "#F00000", "up": "#F0F000", "num1": "#0030FF", "numenter": "#00F0F0",
+    "caps": "#FF9000", "g": "#F0F000", "h": "#F0F000", "k": "#00F000", "l": "#00F000",
+    "quote": "#F00000", "nonushash": "#F00000", "4": "#A000F0", "5": "#A000F0", "6": "#A000F0",
+    "t": "#A000F0", "num/": "#00F0F0", "num8": "#00F0F0", "num5": "#00F0F0", "num2": "#00F0F0"
+  }
+}

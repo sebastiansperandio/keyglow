@@ -1,0 +1,15 @@
+{
+  "name": "Tron Inspiration",
+  "description": "Negro con contornos celestes de neón y dos estelas de motos de luz, una celeste y una naranja.",
+  "category": "Películas y series",
+  "background": "#000000",
+  "rows": ["#00E5FF", null, null, null, null, "#00E5FF"],
+  "keys": {
+    "grave": "#00E5FF", "tab": "#00E5FF", "caps": "#00E5FF", "lshift": "#00E5FF",
+    "backspace": "#00E5FF", "enter": "#00E5FF", "nonushash": "#00E5FF", "rshift": "#00E5FF",
+    "numlock": "#00E5FF", "num/": "#00E5FF", "num*": "#00E5FF", "num-": "#00E5FF", "num+": "#00E5FF",
+    "numenter": "#00E5FF", "num7": "#00E5FF", "num4": "#00E5FF", "num1": "#00E5FF", "a": "#FF6A00",
+    "s": "#FF6A00", "d": "#FF6A00", "f": "#FF6A00", "g": "#FF6A00", "p": "#00E5FF", "o": "#00E5FF",
+    "i": "#00E5FF", "u": "#00E5FF"
+  }
+}

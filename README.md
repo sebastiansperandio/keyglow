@@ -13,7 +13,7 @@ A native macOS app that controls the lighting of the **HyperX Alloy FPS RGB** ke
 - **Per-key colors** saved to the keyboard's 3 profiles (Fn+F1, Fn+F2, Fn+F3).
 - **Live preview:** see every change on the keyboard as you paint, before you save it.
 - **Per-profile brightness**, any value from 5 to 100% (Fn+↑/↓ on the keyboard only gives you 4 levels).
-- **Themes:** Minecraft, Super Mario Bros., GTA Vice City, Cyberpunk 2077, Fortnite, Pac-Man, Zelda, Valorant, Counter-Strike and Matrix *inspired*, plus moods like Fire, Ocean and Aurora. Each one combines the game's colors with its important keys.
+- **Themes:** 40+ themes *inspired* by games (Minecraft, Super Mario Bros., League of Legends, Valorant, Counter-Strike, Tetris, Pokémon, Elden Ring…), movies and TV shows (Stranger Things, Star Wars, The Matrix, Tron, The Simpsons…), plus moods like Fire, Ocean, Sunset and Christmas. Each one combines the game's or movie's colors with its important keys.
 - **Your theme always in view:** the preview of the profile's theme stays in the sidebar, with an option to restore it if you've changed it.
 - **From an image:** pick or drop an image and each key takes the color of what's underneath it.
 - **Colors that match the screen:** the app converts colors so that dark shades don't look as bright as light ones, while keeping the hue. This correction was calibrated by photographing the keyboard (see `docs/PROTOCOL.md`).

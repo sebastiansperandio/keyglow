@@ -1,0 +1,11 @@
+{
+  "name": "Breaking Bad Inspiration",
+  "description": "Verde de la tabla periódica con Br y Ba (B, R, A) en blanco, el cristal azul en el teclado numérico y el amarillo del traje de protección abajo.",
+  "category": "Películas y series",
+  "background": "#00A040",
+  "rows": [null, null, null, null, null, "#FFD000"],
+  "zones": { "numpad": "#40D0FF" },
+  "keys": {
+    "b": "#FFFFFF", "r": "#FFFFFF", "a": "#FFFFFF"
+  }
+}

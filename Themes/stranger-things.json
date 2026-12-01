@@ -1,0 +1,13 @@
+{
+  "name": "Stranger Things Inspiration",
+  "description": "Las luces navideñas de la pared del abecedario: cada letra con su foco de color y todo lo demás a oscuras.",
+  "category": "Películas y series",
+  "background": "#000000",
+  "keys": {
+    "a": "#FF1A1A", "b": "#00E040", "c": "#2050FF", "d": "#FFC000", "e": "#FF6000", "f": "#FF40C0",
+    "g": "#FF1A1A", "h": "#00E040", "i": "#2050FF", "j": "#FFC000", "k": "#FF6000", "l": "#FF40C0",
+    "m": "#FF1A1A", "n": "#00E040", "o": "#2050FF", "p": "#FFC000", "q": "#FF6000", "r": "#FF40C0",
+    "s": "#FF1A1A", "t": "#00E040", "u": "#2050FF", "v": "#FFC000", "w": "#FF6000", "x": "#FF40C0",
+    "y": "#FF1A1A", "z": "#00E040"
+  }
+}

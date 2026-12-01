@@ -1,0 +1,9 @@
+{
+  "name": "Doom Inspiration",
+  "description": "Fuego del infierno que sube desde abajo, con WASD en verde como la armadura del Doom Slayer.",
+  "category": "Juegos",
+  "gradient": { "direction": "vertical", "colors": ["#3A0000", "#B00000", "#FF2800", "#FF9000"] },
+  "keys": {
+    "w": "#20C020", "a": "#20C020", "s": "#20C020", "d": "#20C020", "e": "#FFE000"
+  }
+}

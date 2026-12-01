@@ -1,0 +1,13 @@
+{
+  "name": "Halloween",
+  "description": "Una calabaza con ojos, nariz y sonrisa, cielo violeta arriba y baba verde en el teclado numérico.",
+  "category": "Ambientes",
+  "background": "#FF5A00",
+  "rows": ["#6A00FF", null, null, null, null, "#6A00FF"],
+  "zones": { "navigation": "#6A00FF", "arrows": "#6A00FF", "numpad": "#20C000" },
+  "keys": {
+    "3": "#000000", "w": "#000000", "e": "#000000", "9": "#000000", "i": "#000000", "o": "#000000",
+    "g": "#000000", "h": "#000000", "x": "#000000", "v": "#000000", "n": "#000000",
+    "period": "#000000"
+  }
+}

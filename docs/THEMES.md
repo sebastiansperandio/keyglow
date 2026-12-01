@@ -27,7 +27,7 @@ Las capas se aplican **en este orden**, cada una encima de la anterior. Todas so
 | `zones` | Zona → color. |
 | `keys` | Tecla → color. Es lo último que se aplica, así que gana siempre. |
 
-`category` agrupa los temas en la galería: `Juegos`, `Películas` o `Ambientes`. Los colores van en formato `#RRGGBB`.
+`category` agrupa los temas en la galería: `Juegos`, `Películas y series` o `Ambientes`. Los colores van en formato `#RRGGBB`.
 
 ### Zonas
 

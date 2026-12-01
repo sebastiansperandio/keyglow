@@ -1,0 +1,10 @@
+{
+  "name": "Atardecer",
+  "description": "Cielo violeta y rosa que se vuelve naranja en el horizonte, con el sol escondiéndose en el mar.",
+  "category": "Ambientes",
+  "gradient": { "direction": "vertical", "colors": ["#3C1A9C", "#C83C9C", "#FF5A20", "#FFB400"] },
+  "rows": [null, null, null, null, null, "#1A3CC8"],
+  "keys": {
+    "g": "#FFF0A0", "h": "#FFF0A0", "b": "#FFF0A0"
+  }
+}

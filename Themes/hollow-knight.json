@@ -1,0 +1,11 @@
+{
+  "name": "Hollow Knight Inspiration",
+  "description": "La oscuridad azulada de Hallownest con la máscara del Caballero en el centro y luciérnagas brillando.",
+  "category": "Juegos",
+  "background": "#08124A",
+  "keys": {
+    "r": "#FFFFFF", "u": "#FFFFFF", "f": "#FFFFFF", "g": "#000000", "h": "#000000", "j": "#FFFFFF",
+    "v": "#FFFFFF", "b": "#FFFFFF", "n": "#FFFFFF", "2": "#9CE6FF", "0": "#9CE6FF", "q": "#9CE6FF",
+    "semicolon": "#9CE6FF", "x": "#9CE6FF", "num7": "#9CE6FF", "num3": "#9CE6FF"
+  }
+}

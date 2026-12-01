@@ -1,0 +1,11 @@
+{
+  "name": "Pokémon Inspiration",
+  "description": "Una Poké Ball por filas (rojo, franja negra con el botón y blanco) y Pikachu en el teclado numérico.",
+  "category": "Juegos",
+  "rows": ["#FF0000", "#FF0000", "#FF0000", "#000000", "#FFFFFF", "#FFFFFF"],
+  "zones": { "numpad": "#FFE000" },
+  "keys": {
+    "g": "#FFFFFF", "h": "#FFFFFF", "numlock": "#000000", "num-": "#000000", "num7": "#000000",
+    "num9": "#000000", "num4": "#FF0000", "num6": "#FF0000"
+  }
+}

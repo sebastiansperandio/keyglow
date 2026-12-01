@@ -1,0 +1,14 @@
+{
+  "name": "Navidad",
+  "description": "Un árbol con luces y su estrella en una noche azul, nieve abajo y un regalo en el teclado numérico.",
+  "category": "Ambientes",
+  "background": "#001060",
+  "rows": [null, null, null, null, null, "#FFFFFF"],
+  "zones": { "numpad": "#FF0000" },
+  "keys": {
+    "f5": "#FFD000", "6": "#00B030", "7": "#00B030", "t": "#00B030", "u": "#00B030", "f": "#00B030",
+    "h": "#00B030", "v": "#00B030", "n": "#00B030", "y": "#FF0000", "g": "#FFD000", "j": "#FF0000",
+    "c": "#FFD000", "b": "#00A0FF", "m": "#FF0000", "num/": "#FFD000", "num8": "#FFD000",
+    "num5": "#FFD000", "num2": "#FFD000", "num4": "#FFD000", "num6": "#FFD000"
+  }
+}

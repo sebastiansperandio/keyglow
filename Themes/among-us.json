@@ -1,0 +1,14 @@
+{
+  "name": "Among Us Inspiration",
+  "description": "Tripulantes de colores flotando en el espacio, E (usar), Q (matar) y R (reportar) resaltadas y un tripulante rojo en el teclado numérico.",
+  "category": "Juegos",
+  "background": "#000000",
+  "keys": {
+    "e": "#FFFFFF", "q": "#FF0000", "r": "#FFB000", "tab": "#00C8FF", "2": "#1E40FF", "7": "#00C030",
+    "t": "#FF5ACD", "o": "#FF8000", "l": "#FFF000", "z": "#00FFF0", "n": "#60FF30", "f6": "#8020FF",
+    "f10": "#FFFFFF", "f2": "#505050", "9": "#505050", "j": "#505050", "slash": "#505050",
+    "home": "#505050", "num/": "#FF1A1A", "num*": "#FF1A1A", "num5": "#FF1A1A", "num6": "#FF1A1A",
+    "num2": "#FF1A1A", "num3": "#FF1A1A", "num7": "#9A0000", "num4": "#9A0000", "num8": "#A0F0FF",
+    "num9": "#A0F0FF"
+  }
+}

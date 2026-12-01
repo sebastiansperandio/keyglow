@@ -1,0 +1,11 @@
+{
+  "name": "Barbie Inspiration",
+  "description": "Todo en rosa, con las letras de B-A-R-B-I-E en blanco.",
+  "category": "Películas y series",
+  "background": "#FF1493",
+  "rows": ["#FF8CC8"],
+  "zones": { "navigation": "#FF5AB4", "arrows": "#FF5AB4", "numpad": "#FF5AB4" },
+  "keys": {
+    "b": "#FFFFFF", "a": "#FFFFFF", "r": "#FFFFFF", "i": "#FFFFFF", "e": "#FFFFFF"
+  }
+}

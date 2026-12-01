@@ -1,0 +1,15 @@
+{
+  "name": "Batman Inspiration",
+  "description": "Gotham de noche: edificios oscuros con algunas ventanas encendidas y la batiseñal en el teclado numérico.",
+  "category": "Películas y series",
+  "background": "#000000",
+  "rows": [null, null, null, null, "#102A70", "#102A70"],
+  "zones": { "numpad": "#FFD000", "arrows": "#102A70" },
+  "keys": {
+    "tab": "#102A70", "q": "#FFC040", "caps": "#102A70", "a": "#102A70", "s": "#FFC040",
+    "t": "#102A70", "y": "#102A70", "g": "#102A70", "h": "#FFC040", "o": "#102A70", "p": "#102A70",
+    "l": "#102A70", "semicolon": "#102A70", "quote": "#102A70", "nonushash": "#102A70",
+    "enter": "#102A70", "8": "#102A70", "9": "#FFC040", "x": "#FFC040", "n": "#FFC040",
+    "period": "#FFC040", "num4": "#000000", "num5": "#000000", "num6": "#000000", "num8": "#000000"
+  }
+}

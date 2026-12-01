@@ -1,0 +1,12 @@
+{
+  "name": "Argentina",
+  "description": "Franjas celestes y blanca de la bandera, con el Sol de Mayo en el centro.",
+  "category": "Ambientes",
+  "rows": ["#4CB4FF", "#4CB4FF", "#FFFFFF", "#FFFFFF", "#4CB4FF", "#4CB4FF"],
+  "zones": { "numpad": "#FFFFFF" },
+  "keys": {
+    "t": "#FFC000", "y": "#FFC000", "g": "#FFC000", "h": "#FFC000", "numlock": "#4CB4FF",
+    "num/": "#4CB4FF", "num*": "#4CB4FF", "num-": "#4CB4FF", "num0": "#4CB4FF", "num.": "#4CB4FF",
+    "numenter": "#4CB4FF"
+  }
+}

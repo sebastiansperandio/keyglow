@@ -26,7 +26,7 @@ enum ThemeLibrary {
 
     /// Temas agrupados por categoría, en un orden fijo.
     static var sections: [(title: String, entries: [Entry])] {
-        let order = ["Juegos", "Películas", "Ambientes"]
+        let order = ["Juegos", "Películas y series", "Ambientes"]
         let grouped = Dictionary(grouping: all) { $0.theme.category ?? "Otros" }
         return grouped.keys
             .sorted { (order.firstIndex(of: $0) ?? 99, $0) < (order.firstIndex(of: $1) ?? 99, $1) }

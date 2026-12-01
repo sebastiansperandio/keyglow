@@ -1,0 +1,13 @@
+{
+  "name": "Elden Ring Inspiration",
+  "description": "El Árbol Áureo brillando en dorado sobre la oscuridad de las Tierras Intermedias.",
+  "category": "Juegos",
+  "background": "#140A00",
+  "keys": {
+    "f3": "#FFE080", "f4": "#FFE080", "f5": "#FFE080", "f6": "#FFE080", "f7": "#FFE080",
+    "f8": "#FFE080", "3": "#FFB000", "4": "#FFB000", "5": "#FFB000", "6": "#FFB000", "7": "#FFB000",
+    "8": "#FFB000", "9": "#FFB000", "0": "#FFB000", "e": "#FFB000", "r": "#FFB000", "t": "#FFB000",
+    "y": "#FFB000", "u": "#FFB000", "i": "#FFB000", "o": "#FFB000", "g": "#C07000", "h": "#C07000",
+    "b": "#C07000", "space": "#5A3200"
+  }
+}

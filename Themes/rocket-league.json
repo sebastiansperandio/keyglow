@@ -1,0 +1,10 @@
+{
+  "name": "Rocket League Inspiration",
+  "description": "Equipo azul contra equipo naranja, la cancha verde abajo y la pelota en la barra espaciadora (saltar).",
+  "category": "Juegos",
+  "gradient": { "direction": "horizontal", "colors": ["#0070FF", "#FF7A00"], "smooth": false },
+  "rows": [null, null, null, null, null, "#20B020"],
+  "keys": {
+    "space": "#FFFFFF"
+  }
+}

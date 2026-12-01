@@ -1,0 +1,12 @@
+{
+  "name": "Star Wars Jedi Inspiration",
+  "description": "Espacio con estrellas, un sable de luz azul en la barra espaciadora y uno verde en el teclado numérico.",
+  "category": "Películas y series",
+  "background": "#000000",
+  "keys": {
+    "f2": "#909090", "f7": "#909090", "f11": "#909090", "4": "#909090", "9": "#909090",
+    "q": "#909090", "p": "#909090", "k": "#909090", "x": "#909090", "num/": "#00FF40",
+    "pgdn": "#909090", "space": "#0060FF", "lalt": "#A0A0A0", "num0": "#A0A0A0", "num8": "#00FF40",
+    "num5": "#00FF40", "num2": "#00FF40"
+  }
+}

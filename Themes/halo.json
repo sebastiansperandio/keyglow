@@ -1,0 +1,10 @@
+{
+  "name": "Halo Inspiration",
+  "description": "Verde militar del Jefe Maestro, el visor dorado arriba y la barra de escudo en celeste. F (golpe) y G (granada) resaltadas.",
+  "category": "Juegos",
+  "background": "#3C7800",
+  "rows": ["#FF9C00", "#00B4FF"],
+  "keys": {
+    "w": "#FFFFFF", "a": "#FFFFFF", "s": "#FFFFFF", "d": "#FFFFFF", "f": "#FF9C00", "g": "#FF9C00"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vaporwave",
+  "description": "Degradé de cian a rosa estilo años 80 con un sol a franjas en el teclado numérico.",
+  "category": "Ambientes",
+  "gradient": { "direction": "vertical", "colors": ["#01CDFE", "#B967FF", "#FF71CE"] },
+  "keys": {
+    "numlock": "#FFE000", "num/": "#FFE000", "num*": "#FFE000", "num-": "#FFE000", "num7": "#FFB000",
+    "num8": "#FFB000", "num9": "#FFB000", "num+": "#FFB000", "num4": "#FF7A50", "num5": "#FF7A50",
+    "num6": "#FF7A50", "num1": "#FF3C9C", "num2": "#FF3C9C", "num3": "#FF3C9C",
+    "numenter": "#FF3C9C", "num0": "#B000C8", "num.": "#B000C8"
+  }
+}

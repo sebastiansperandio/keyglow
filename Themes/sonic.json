@@ -1,0 +1,13 @@
+{
+  "name": "Sonic Inspiration",
+  "description": "El azul de Sonic, anillos dorados, las 7 Esmeraldas del Caos en las teclas de función y el pasto y la tierra a cuadros de Green Hill.",
+  "category": "Juegos",
+  "background": "#0050FF",
+  "rows": ["#001A80", null, null, null, "#20C020", "#8A4A10"],
+  "keys": {
+    "f3": "#00FF40", "f4": "#FF0000", "f5": "#80C0FF", "f6": "#FFF000", "f7": "#00FFFF",
+    "f8": "#B000FF", "f9": "#FFFFFF", "3": "#FFD000", "4": "#FFD000", "5": "#FFD000", "i": "#FFD000",
+    "o": "#FFD000", "p": "#FFD000", "z": "#FF0000", "x": "#FF0000", "lwin": "#E08020",
+    "space": "#E08020", "fn": "#E08020", "left": "#E08020", "right": "#E08020", "num.": "#E08020"
+  }
+}

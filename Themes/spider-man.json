@@ -1,0 +1,12 @@
+{
+  "name": "Spider-Man Inspiration",
+  "description": "El rojo y azul del traje, con la araña negra en el centro y los ojos blancos en el teclado numérico.",
+  "category": "Películas y series",
+  "background": "#FF0000",
+  "rows": [null, null, null, null, "#0030FF", "#0030FF"],
+  "zones": { "modifiers": "#0030FF" },
+  "keys": {
+    "y": "#000000", "g": "#000000", "h": "#000000", "t": "#000000", "u": "#000000", "b": "#000000",
+    "num7": "#FFFFFF", "num4": "#FFFFFF", "num9": "#FFFFFF", "num6": "#FFFFFF", "esc": "#FF0000"
+  }
+}

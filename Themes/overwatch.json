@@ -1,0 +1,11 @@
+{
+  "name": "Overwatch Inspiration",
+  "description": "Naranja característico con las habilidades (Shift, E) en blanco y la definitiva (Q) cargada en celeste.",
+  "category": "Juegos",
+  "background": "#FF7A00",
+  "rows": ["#FFFFFF"],
+  "zones": { "navigation": "#FFFFFF", "arrows": "#FFFFFF" },
+  "keys": {
+    "lshift": "#FFFFFF", "e": "#FFFFFF", "r": "#FFFFFF", "q": "#00D8FF"
+  }
+}

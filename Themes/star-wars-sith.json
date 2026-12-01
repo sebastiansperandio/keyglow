@@ -1,0 +1,11 @@
+{
+  "name": "Star Wars Sith Inspiration",
+  "description": "El lado oscuro: negro con rojo imperial arriba, un sable rojo en la barra espaciadora y otro en el teclado numérico.",
+  "category": "Películas y series",
+  "background": "#000000",
+  "rows": ["#600000"],
+  "keys": {
+    "space": "#FF0000", "num/": "#FF0000", "num8": "#FF0000", "num5": "#FF0000", "num2": "#FF0000",
+    "lalt": "#A0A0A0", "num0": "#A0A0A0"
+  }
+}

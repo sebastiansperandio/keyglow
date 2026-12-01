@@ -1,0 +1,12 @@
+{
+  "name": "The Last of Us Inspiration",
+  "description": "Una ciudad tomada por la vegetación, asfalto roto abajo y luciérnagas amarillas.",
+  "category": "Juegos",
+  "background": "#2A8A10",
+  "rows": [null, null, null, null, null, "#505050"],
+  "keys": {
+    "z": "#505050", "x": "#505050", "m": "#505050", "comma": "#505050", "nonusbackslash": "#505050",
+    "f4": "#FFD040", "9": "#FFD040", "r": "#FFD040", "k": "#FFD040", "b": "#FFD040",
+    "num8": "#FFD040", "pgup": "#FFD040"
+  }
+}
