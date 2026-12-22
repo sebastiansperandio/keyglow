@@ -34,13 +34,9 @@ A native macOS app that controls the lighting of the **HyperX Alloy FPS RGB** ke
 
 ## Installation
 
-### Download
+### Mac App Store
 
-1. On the [latest release](https://github.com/sebastiansperandio/keyglow/releases/latest), under *Assets*, download **`Keyglow-x.y.z.zip`**. Don't download *Source code*: that's the source, not the app.
-2. Unzip it and move **Keyglow.app** to your Applications folder.
-3. Open it.
-
-The app is signed and notarized by Apple. It runs on both Apple Silicon and Intel Macs.
+Keyglow is coming soon to the **Mac App Store** as a paid app, ready to install and with automatic updates. The source code stays available here: if you're a developer, you can build it yourself.
 
 ### Build from source
 
