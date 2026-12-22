@@ -74,14 +74,6 @@ struct InspectorView: View {
             }
 
             Section {
-                LabeledContent("Efecto", value: "Estático")
-            } header: {
-                Text("Efecto")
-            } footer: {
-                Text("Ola, respiración y ciclo de color llegan en una próxima versión.")
-            }
-
-            Section {
                 HStack(spacing: 10) {
                     Image(systemName: "sun.min").foregroundStyle(.secondary)
                     Slider(value: Binding(
@@ -162,7 +154,7 @@ private struct ThemeSection: View {
                 } label: {
                     Label("Elegir un tema…", systemImage: "paintpalette")
                 }
-                .help("Minecraft, Mario, GTA y más (⌘T)")
+                .help("Ver la galería de temas (⌘T)")
             }
         }
     }
